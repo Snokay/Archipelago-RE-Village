@@ -70,7 +70,7 @@ Otherwise: launcher > **Bug report** (zips the logs on your Desktop) and send it
 - Mod by **Snokayy**. 
 - Built on [REFramework](https://github.com/praydog/REFramework) and [lua-apclientpp](https://github.com/black-sliver/lua-apclientpp). 
 - Inspired by the [Resident Evil 7 Archipelago client from ElGrenier](https://github.com/ElGrenier/RE7_AP_SetupGuide) and the [Resident Evil 4 Archipelago launcher from Meta](https://github.com/LiterallyMetaphorical/RE4R-AP-Wizard). 
-- **AI**: AI is used for this project; it is vibe coding, but every piece of code is reviewed by a human to make sure everything is in order.
+- **AI**: this project is developed with AI assistance; I review and verify the code. See [AI_DISCLOSURE.md](AI_DISCLOSURE.md).
 - **Not affiliated with Archipelago**: this is an independent project. If you run into a problem, join the [Discord](https://discord.gg/yqKUMMkWhr) or open an [issue on GitHub](../../issues); please don't ask for help on the official Archipelago Discord.
 - Resident Evil Village © Capcom; this project is not affiliated with Capcom.
 ---
@@ -162,6 +162,6 @@ objets clés, armes, viandes et valises reçus (en couleur une fois obtenus), et
 - Mod par **Snokayy**.
 - Basé sur [REFramework](https://github.com/praydog/REFramework) et [lua-apclientpp](https://github.com/black-sliver/lua-apclientpp).
 - Inspiré du client Archipelago de Resident Evil 7 et du launcher Archipelago de Resident Evil 4.
-- **IA** : l'IA est utilisée pour ce projet ; c'est du vibe coding, mais chaque code est examiné par un humain pour vérifier que tout est en ordre.
+- **IA** : ce projet est développé avec l'aide d'une IA ; je relis et vérifie le code. Voir [AI_DISCLOSURE.md](AI_DISCLOSURE.md).
 - **Non affilié à Archipelago** : c'est un projet indépendant. En cas de problème, rejoins le [Discord](https://discord.gg/yqKUMMkWhr) ou ouvre un [rapport sur GitHub](../../issues) ; ne demande pas d'aide sur le Discord officiel d'Archipelago.
 - Resident Evil Village © Capcom ; ce projet n'est pas affilié à Capcom.

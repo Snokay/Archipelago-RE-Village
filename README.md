@@ -1,4 +1,4 @@
-# RE Village Archipelago — alpha 0.9.1.36
+# RE Village Archipelago — beta 0.9.1.36
 
 ### 📖 [Setup guide / Guide d'installation](SETUP_GUIDE.md) · ⬇️ [Download / Télécharger](../../releases) · 💬 [Discord](https://discord.gg/yqKUMMkWhr)
 
@@ -7,7 +7,7 @@
 [Archipelago](https://archipelago.gg) mod for **Resident Evil Village** (Steam, PC): the game's items
 are shuffled with the other players of a multiworld.
 
-> **Alpha**: playable from start to finish, but expect bugs. Please report them (see below).
+> **Beta**: playable from start to finish, but expect bugs. Please report them (see below).
 
 ## Features
 
@@ -75,13 +75,13 @@ Otherwise: launcher > **Bug report** (zips the logs on your Desktop) and send it
 - Resident Evil Village © Capcom; this project is not affiliated with Capcom.
 ---
 
-# RE Village Archipelago — alpha 0.9.1.36 (français)
+# RE Village Archipelago — bêta 0.9.1.36 (français)
 
 Mod [Archipelago](https://archipelago.gg) pour **Resident Evil Village** (Steam, PC) : les objets du jeu
 sont mélangés avec ceux des autres joueurs d'un multiworld. Ce que tu ramasses peut appartenir à un
 autre jeu, et tes objets peuvent tomber chez les autres.
 
-> **Alpha** : le mod est jouable du début à la fin, mais attends-toi à des bugs. Signale-les (voir
+> **Bêta** : le mod est jouable du début à la fin, mais attends-toi à des bugs. Signale-les (voir
 > plus bas), c'est le but de cette version.
 
 ## Ce que contient le mod
